@@ -4,11 +4,16 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>Abdullah Mahmoud</title>
+		<title>Abdallah Mahmoud</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Abdallah Mahmoud, Junior Data Engineer building ETL pipelines and data warehouses with SQL Server, SSIS, Microsoft Fabric, Python, and Airflow." />
+		<meta property="og:title" content="Abdallah Mahmoud | Junior Data Engineer" />
+		<meta property="og:description" content="ETL pipelines, data warehousing, and dimensional modeling. SQL Server, SSIS, Microsoft Fabric, Python, Airflow." />
+		<meta property="og:type" content="website" />
+		<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
@@ -18,18 +23,19 @@
 			<div id="wrapper" class="fade-in">
 
 				<!-- Intro -->
-
 					<div id="intro">
-						<h1>Abdullah Mahmoud<br /></h1>
-						<p>Junior Data Engineer focused on Data Warehousing, ETL pipelines, and analytical data modeling. Python • SQL • Databases • Linux <a href="https://www.linkedin.com/in/abdullah-mahmoud-960a1b255">@Abdullah Mahmoud</a></p>
-						<ul class="actions">
+						<h1>Abdallah Mahmoud<br /></h1>
+						<p>Junior Data Engineer building ETL pipelines and data warehouses. Data Engineering Trainee at Global Brands Group (GBG).<br />
+						SQL Server • SSIS • Microsoft Fabric • Python • Airflow • Power BI <a href="https://www.linkedin.com/in/abdullah-mahmoud-960a1b255">LinkedIn</a></p>
+			            <ul class="actions">
 							<li><a href="#main" class="button icon solid solo fa-arrow-down scrolly">View My Work</a></li>
+							<li><a href="https://drive.google.com/file/d/1hZsdryDgWTjeN9qJ_A6cIZOogxlXqPR9/view?usp=sharing" class="button" target="_blank" rel="noopener">View CV</a></li>
 						</ul>
 					</div>
 
 				<!-- Header -->
 					<header id="header">
-						<a href="index.html" class="logo">Abdullah Mahmoud</a>
+						<a href="index.html" class="logo">Abdallah Mahmoud</a>
 					</header>
 
 				<!-- Nav -->
@@ -42,9 +48,8 @@
 							<li><a href="Contact.html">Contact Me</a></li>
 						</ul>
 						<ul class="icons">
-							<li><a href="http://www.linkedin.com/in/abdullah-mahmoud-960a1b255" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
+							<li><a href="https://www.linkedin.com/in/abdullah-mahmoud-960a1b255" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
 							<li><a href="https://github.com/Abdallah531" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-							
 						</ul>
 					</nav>
 
@@ -54,18 +59,18 @@
 						<!-- Featured Post -->
 							<article class="post featured">
 								<header class="major">
-									<h2><a href="https://github.com/Abdallah531/Sales-Data-Warehouse-Project">Sales Data Warehouse Project<br />
+									<h2><a href="https://github.com/Abdallah531/Online-Bookstore-Data-Warehouse">Online Bookstore Data Warehouse<br />
 									</a></h2>
 									<p>
-									Designed and built a modern sales data warehouse using Medallion Architecture (Bronze/Silver/Gold).
-									Developed ETL pipelines to ingest raw ERP and CRM data, clean and standardize datasets,
-									and model them into star-schema fact and dimension tables optimized for analytical reporting.
-									</p>				
-									<p>Tech: SQL Server, ETL, Medallion Architecture (Bronze/Silver/Gold), Star Schema</p>
+									Built an on-premises ODS/STG/DWH pipeline with SSIS, integrating 4 Azure SQL source tables into a Star Schema (1 fact, 5 dimensions).
+									Implemented incremental change detection, soft deletes, surrogate key preservation, and inferred/unknown members for late-arriving data.
+									Then rebuilt the solution on Microsoft Fabric using Data Pipelines, PySpark notebooks, and stored procedures.
+									</p>
+									<p>Tech: SQL Server, SSIS, SSAS Tabular, Power BI, Microsoft Fabric, PySpark</p>
 								</header>
-								<a href="https://github.com/Abdallah531/Sales-Data-Warehouse-Project" class="image main"><img src="images/unnamed.jpg" alt="" /></a>
+								<a href="https://github.com/Abdallah531/Online-Bookstore-Data-Warehouse" class="image main"><img src="images/bookstore.png" alt="Online Bookstore Data Warehouse architecture" /></a>
 								<ul class="actions special">
-									<li><a href="https://github.com/Abdallah531/Sales-Data-Warehouse-Project" class="button large">View Project</a></li>
+									<li><a href="https://github.com/Abdallah531/Online-Bookstore-Data-Warehouse" class="button large">View Project</a></li>
 								</ul>
 							</article>
 
@@ -73,34 +78,74 @@
 							<section class="posts">
 								<article>
 									<header>
-										<h2><a href="https://github.com/Abdallah531/DW_ATG_Area_Fact_Table_Data_Mart">DW ATG Area Fact Table Data Mart</a></h2>
+										<h2><a href="https://github.com/Abdallah531/Realtime-Crypto-Sentinel-Pipeline">Crypto Sentinel Pipeline</a></h2>
 									</header>
-									<a href="https://github.com/Abdallah531/DW_ATG_Area_Fact_Table_Data_Mart" class="image fit"><img src="images/2.png" alt="" /></a>
-									<p>Implemented fact and dimension tables optimized for analytical queries. Built ETL processes to load clean, analytics-ready data and support common business reporting needs.</p>
+									<a href="https://github.com/Abdallah531/Realtime-Crypto-Sentinel-Pipeline" class="image fit"><img src="images/crypto.png" alt="Crypto Sentinel pipeline architecture and dashboard" /></a>
+                                    <p>
+                                        Market monitoring pipeline with hourly API ingestion orchestrated by 3 Airflow DAGs,
+                                        storing data in a 6-table PostgreSQL warehouse using Medallion Architecture and Star Schema.
+                                        Implemented anomaly detection using RSI, Z-Score, and rolling metrics, with a Power BI
+                                        DirectQuery dashboard featuring 4 KPIs and 8+ visuals. Containerized with Docker Compose.
+                                    </p>								
+                                    <p>Tech: Python, Apache Airflow, PostgreSQL, Docker, Power BI, REST APIs</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Abdallah531/Realtime-Crypto-Sentinel-Pipeline" class="button">View Project</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<h2><a href="https://github.com/Abdallah531/Sales-Data-Warehouse-Project">Sales Data Warehouse</a></h2>
+									</header>
+									<a href="https://github.com/Abdallah531/Sales-Data-Warehouse-Project" class="image fit"><img src="images/5.png" alt="Sales Data Warehouse architecture diagram" /></a>
+									<p>Medallion warehouse integrating ERP and CRM data, with ETL transformations for cleansing, standardization, and validation. Gold layer is a Star Schema with 1 fact table and 2 dimensions, with documented architecture and data flow.</p>
+									<p>Tech: SQL Server, T-SQL, ETL, Medallion Architecture, Star Schema</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Abdallah531/Sales-Data-Warehouse-Project" class="button">View Project</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<h2><a href="https://github.com/Abdallah531/DW_ATG_Area_Fact_Table_Data_Mart">Retail Data Warehouse & Data Mart</a></h2>
+									</header>
+									<a href="https://github.com/Abdallah531/DW_ATG_Area_Fact_Table_Data_Mart" class="image fit"><img src="images/2.png" alt="Retail data warehouse and data mart schema" /></a>
+									<p>Academic project: designed and implemented a retail data warehouse and data mart using dimensional modeling. Built SSIS ETL workflows covering staging, dimension loading, and fact loading.</p>
+									<p>Tech: SQL Server, T-SQL, SSIS</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/Abdallah531/DW_ATG_Area_Fact_Table_Data_Mart" class="button">View Project</a></li>
 									</ul>
 								</article>
 								<article>
 									<header>
-										<h2><a href="https://github.com/Abdallah531/GloucoGuide">GloucoGuide – Backend & Data Layer<br />
-										</a></h2>
+										<h2><a href="https://github.com/Abdallah531/GloucoGuide">GloucoGuide – Diabetes Health Management Platform</a></h2>
 									</header>
-									<a href="https://github.com/Abdallah531/GloucoGuide" class="image fit"><img src="images/3.jpg" alt="" /></a>
-									<p>Worked on backend services and data persistence, designing relational schemas and APIs to manage user data and application workflows. The focus was on clean data storage, retrieval, and system reliability.</p>
+									<a href="https://github.com/Abdallah531/GloucoGuide" class="image fit"><img src="images/3.jpg" alt="GloucoGuide diabetes management platform" /></a>
+									<p>Graduation project. I developed the Spring Boot backend, including RESTful APIs, the database schema, and secure authentication with Spring Security. Integrated Python/Flask machine learning services for diabetes risk prediction and personalized health recommendations.</p>
+									<p>Tech: Java, Spring Boot, React.js, Python, Flask, MySQL, Azure</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/Abdallah531/GloucoGuide" class="button">View Project</a></li>
 									</ul>
 								</article>
 								<article>
 									<header>
-										<h2><a href="https://github.com/Abdallah531/Pizza-Sales-Dashboard">Pizza Sales Data Analysis<br />
-										</a></h2>
+										<h2><a href="https://github.com/Abdallah531/Pizza-Sales-Dashboard">Pizza Sales Data Analysis</a></h2>
 									</header>
-									<a href="https://github.com/Abdallah531/Pizza-Sales-Dashboard" class="image fit"><img src="images/4.jpg" alt="" /></a>
-									<p>Analyzed pizza sales data, calculated KPIs, and created an interactive Power BI dashboard. Identified top-selling pizza types, peak demand periods, and trends to support data-driven business decisions.</p>
+									<a href="https://github.com/Abdallah531/Pizza-Sales-Dashboard" class="image fit"><img src="images/4.jpg" alt="Pizza sales Power BI dashboard" /></a>
+									<p>Analyzed pizza sales data, calculated KPIs, and built an interactive Power BI dashboard identifying top-selling pizza types, peak demand periods, and trends.</p>
+									<p>Tech: Power BI</p>
 									<ul class="actions special">
 										<li><a href="https://github.com/Abdallah531/Pizza-Sales-Dashboard" class="button">View Project</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<h2><a href="https://abdallah531.github.io/AbdullahMahmoud.github.io/">Personal Portfolio Website</a></h2>
+									</header>
+									<a href="https://abdallah531.github.io/AbdullahMahmoud.github.io/" class="image fit">
+										<img src="images/portfolio.png" alt="Personal portfolio website homepage" />
+									</a>
+									<p>Customized and deployed a responsive personal portfolio website based on an HTML5 UP template to showcase my data engineering projects, technical skills, education, and certifications.</p>									<p>Tech: HTML5, CSS3, JavaScript, GitHub Pages</p>
+									<ul class="actions special">
+										<li><a href="https://abdallah531.github.io/AbdullahMahmoud.github.io/" class="button">View Website</a></li>
 									</ul>
 								</article>
 							</section>
@@ -112,11 +157,11 @@
 						<section class="split contact">
 							<section class="alt">
 								<h3>Location</h3>
-								<p>6th of October City, Egypt<br />
+								<p>6th of October City, Giza, Egypt<br />
 								</p>
 							</section>
 							<section>
-								<h3>WhatsApp</h3>
+								<h3>Phone / WhatsApp</h3>
 								<p><a href="tel:+201001734106">(+20) 1001734106</a></p>
 							</section>
 							<section>
@@ -126,7 +171,7 @@
 							<section>
 								<h3>Social</h3>
 								<ul class="icons alt">
-									<li><a href="http://www.linkedin.com/in/abdullah-mahmoud-960a1b255" class="icon brands alt fa-linkedin"><span class="label">linkedin</span></a></li>
+									<li><a href="https://www.linkedin.com/in/abdullah-mahmoud-960a1b255" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
 									<li><a href="https://github.com/Abdallah531" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
 								</ul>
 							</section>
@@ -135,7 +180,7 @@
 
 				<!-- Copyright -->
 					<div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+						<ul><li>&copy; 2026 Abdallah Mahmoud</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
 					</div>
 
 			</div>

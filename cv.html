@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abdallah Mahmoud | Junior Data Engineer CV</title>
+<meta name="description" content="CV of Abdallah Mahmoud, Junior Data Engineer: ETL, data warehousing, dimensional modeling, and BI with SQL Server, SSIS, Microsoft Fabric, Airflow, Python, and Power BI.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+<!-- Link preview (LinkedIn, WhatsApp, Slack...) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Abdallah Mahmoud | Junior Data Engineer CV">
+<meta property="og:description" content="ETL, data warehousing, and BI. SQL Server, SSIS, Microsoft Fabric, Airflow, Python, and Power BI.">
+<meta property="og:url" content="https://abdallah531.github.io/cv.html">
+<meta property="og:image" content="https://abdallah531.github.io/cv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    color-scheme: dark;
+    --bg-1: #050f26;
+    --bg-2: #0a2150;
+    --cyan: #4cc9f0;
+    --text: #ffffff;
+    --muted: #9fd4ff;
+    --line: rgba(127, 211, 255, 0.28);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 60%, #0b3a82 100%) fixed;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 28px 20px 56px; }
+
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+  .eyebrow { display: flex; align-items: center; gap: 10px; color: var(--cyan); font-size: 13px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; }
+  .eyebrow::before { content: ""; width: 32px; height: 4px; border-radius: 2px; background: var(--cyan); }
+  h1 { margin: 8px 0 4px; font-size: clamp(28px, 5vw, 44px); font-weight: 800; letter-spacing: -0.5px; line-height: 1.1; }
+  h1 span { background: linear-gradient(90deg, #1fa0ff, #3cd7ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .updated { color: var(--muted); font-size: 14px; min-height: 20px; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 11px 20px; border-radius: 999px;
+    font: 600 15px "Inter", system-ui, sans-serif; color: #fff; text-decoration: none;
+    border: 1px solid var(--line); background: rgba(255, 255, 255, 0.07);
+    transition: background 0.15s, transform 0.15s;
+  }
+  .btn:hover { background: rgba(255, 255, 255, 0.14); transform: translateY(-1px); }
+  .btn.primary { background: linear-gradient(90deg, #1e6fff, #19a7ff); border-color: transparent; }
+  .btn.primary:hover { background: linear-gradient(90deg, #3a82ff, #34b5ff); }
+  .btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+
+  #pages { width: 100%; }
+  #pages canvas {
+    display: block; width: 100%; height: auto; margin: 0 0 20px;
+    background: #fff; border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+  }
+  #status { color: var(--muted); text-align: center; padding: 60px 0; font-size: 16px; }
+  #status a { color: var(--cyan); }
+
+  footer { margin-top: 12px; text-align: center; color: var(--muted); font-size: 14px; }
+  footer a { color: var(--cyan); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <div class="eyebrow">Curriculum Vitae</div>
+      <h1>Abdallah Mahmoud<br><span>Junior Data Engineer</span></h1>
+      <div class="updated" id="updated"></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="cv.pdf" download="Abdallah_Mahmoud_Junior_Data_Engineer_CV.pdf">Download PDF</a>
+      <a class="btn" href="cv.pdf" target="_blank" rel="noopener">Open PDF</a>
+      <a class="btn" href="index.html">Portfolio</a>
+    </div>
+  </header>
+
+  <main>
+    <div id="pages" aria-label="CV pages"></div>
+    <div id="status">Loading CV…</div>
+    <noscript><p id="status">JavaScript is required to preview the CV here. <a href="cv.pdf">Open the PDF directly</a>.</p></noscript>
+  </main>
+
+  <footer>
+    <a href="index.html">Portfolio</a> ·
+    <a href="https://github.com/Abdallah531">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/abdullah-mahmoud-960a1b255">LinkedIn</a> ·
+    <a href="mailto:a.mahmoud6111@gmail.com">Email</a>
+  </footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function () {
+  var PDF_URL = "cv.pdf";           // keep this file name fixed; replace the file to update the CV
+  var pagesEl = document.getElementById("pages");
+  var statusEl = document.getElementById("status");
+  var lastWidth = 0, token = 0, timer;
+
+  function fail() {
+    statusEl.innerHTML = 'The preview could not load. <a href="' + PDF_URL + '">Open or download the PDF</a>.';
+    statusEl.style.display = "block";
+  }
+
+  async function render() {
+    var my = ++token;
+    var width = pagesEl.clientWidth;
+    lastWidth = width;
+    try {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+      var pdf = await pdfjsLib.getDocument(PDF_URL).promise;
+      var dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+      var frag = document.createDocumentFragment();
+      for (var i = 1; i <= pdf.numPages; i++) {
+        var page = await pdf.getPage(i);
+        var base = page.getViewport({ scale: 1 });
+        var vp = page.getViewport({ scale: (width / base.width) * dpr });
+        var canvas = document.createElement("canvas");
+        canvas.width = Math.floor(vp.width);
+        canvas.height = Math.floor(vp.height);
+        await page.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+        frag.appendChild(canvas);
+        if (my !== token) return;   // a newer render started (window resized)
+      }
+      pagesEl.replaceChildren(frag);
+      statusEl.style.display = "none";
+    } catch (e) {
+      if (my === token) fail();
+    }
+  }
+
+  // "Updated <month year>" from the file's Last-Modified header (skipped silently if unavailable)
+  fetch(PDF_URL, { method: "HEAD" }).then(function (r) {
+    var lm = r.headers.get("last-modified");
+    var d = lm ? new Date(lm) : null;
+    if (d && !isNaN(d)) {
+      document.getElementById("updated").textContent =
+        "Updated " + d.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+    }
+  }).catch(function () {});
+
+  window.addEventListener("resize", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (Math.abs(pagesEl.clientWidth - lastWidth) > 40) render();
+    }, 300);
+  });
+
+  if (window.pdfjsLib) render(); else fail();
+})();
+</script>
+</body>
+</html>
